@@ -1,4 +1,3 @@
-
 # Mini Message Board
 
 A simple message board application built with **Node.js**, **Express**, and **EJS** as part of [The Odin Project – NodeJS Course](https://www.theodinproject.com/).
@@ -58,18 +57,30 @@ Users can view messages posted on the board, submit new messages, and open indiv
 
 ```text
 mini-message-board/
+├── controllers/
+│   └── messagesController.js
+├── db/
+│   ├── pool.js
+│   ├── queries.js
+│   └── seed.js
+├── error/
+│   └── customNotFoundError.js
 ├── public/
 │   └── styles.css
+├── routes/
+│   └── indexRouter.js
 ├── views/
 │   ├── index.ejs
-│   ├── new.ejs
+│   ├── form.ejs
 │   └── message.ejs
+├── .env
+├── .gitignore
 ├── app.js
 ├── package.json
 └── README.md
 ```
 
-*Note: The project structure may vary depending on your implementation.*
+_Note: The project structure may vary depending on your implementation._
 
 ## Learning Objectives
 
