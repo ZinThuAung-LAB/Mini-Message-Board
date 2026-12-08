@@ -26,6 +26,6 @@ app.use((err, req, res, next) => {
     .send(err.message || "Internal Server Error");
 });
 
-app.listen(PORT, () => {
+app.listen(PORT, "0.0.0.0", () => {
   console.log(`Mini Message Board running on http://localhost:${PORT}`);
 });
